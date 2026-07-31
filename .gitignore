@@ -1,0 +1,13 @@
+# Entornos virtuales de Python
+venv/
+.venv/
+env/
+
+# Archivos de Jupyter Notebook y cache
+.ipynb_checkpoints/
+__pycache__/
+
+# Datasets pesados o credenciales
+*.csv
+*.parquet
+.env
